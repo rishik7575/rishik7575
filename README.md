@@ -28,6 +28,14 @@
 
 ---
 
+### 🏆 Certifications
+<p align="left">
+  <img src="https://img.shields.io/badge/SAP%20Certified%20Associate-ABAP%20Cloud%20Backend%20Developer-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ABAP Cloud Certified" />
+  <img src="https://img.shields.io/badge/SAP%20Certified-Generative%20AI%20Developer-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP GenAI Certified" />
+</p>
+
+---
+
 ### 🛠️ Tech Stack & Tools
 
 #### 📊 Data Science & Analytics
