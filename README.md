@@ -1,22 +1,23 @@
+<!-- ==================== HERO HEADER ==================== -->
 <div align="center">
-  <h1>Hi 👋, I'm Rishik Maduri</h1>
+  <h1>Rishik Maduri</h1>
   <h3>Data Science &bull; GenAI &amp; Agentic AI &bull; SAP ABAP Cloud</h3>
   <p>
-    <a href="[https://github.com/rishik7575](https://github.com/rishik7575)">
-      <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Intelligent+Data+%26+AI+Systems;Machine+Learning+%7C+Deep+Learning+%7C+LLMs+%26+RAG;Agentic+AI+Workflows+%26+n8n+Automation;SAP+Certified+ABAP+Cloud+%26+GenAI+Developer](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Intelligent+Data+%26+AI+Systems;Machine+Learning+%7C+Deep+Learning+%7C+LLMs+%26+RAG;Agentic+AI+Workflows+%26+n8n+Automation;SAP+Certified+ABAP+Cloud+%26+GenAI+Developer)" alt="Typing SVG" />
+    <a href="https://github.com/rishik7575">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Turning+Data+Into+Intelligent+AI+Systems;Machine+Learning+%7C+Deep+Learning+%7C+LLMs+%26+RAG;Agentic+AI+Workflows+%26+n8n+Automation;SAP+Certified+ABAP+Cloud+%26+GenAI+Developer" alt="Typing SVG" />
     </a>
   </p>
   <p>
-    <a href="[https://www.linkedin.com/in/rishik-venkat-shiva-sai-maduri-960716301/](https://www.linkedin.com/in/rishik-venkat-shiva-sai-maduri-960716301/)" target="_blank">
-      <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" />
+    <a href="https://www.linkedin.com/in/rishik-venkat-shiva-sai-maduri-960716301/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:rishikmaduri@gmail.com">
-      <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="[https://rishik-sap-portfolio.netlify.app](https://rishik-sap-portfolio.netlify.app)" target="_blank">
-      <img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)" alt="Portfolio" />
+    <a href="https://rishik-sap-portfolio.netlify.app" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
     </a>
-    <img src="[https://komarev.com/ghpvc/?username=rishik7575&label=Profile%20Views&color=38BDF8&style=for-the-badge](https://komarev.com/ghpvc/?username=rishik7575&label=Profile%20Views&color=38BDF8&style=for-the-badge)" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=rishik7575&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
@@ -26,15 +27,16 @@
 
 <table>
   <tr>
-    <td width="56%" valign="top">
-      <p>I'm a <b>Data Science &amp; AI Developer</b> based in Hyderabad, India, focused on turning raw data into predictive, generative, and autonomous solutions.</p>
+    <td width="55%" valign="top">
+      <p>I'm a <b>Data Science &amp; AI Developer</b> based in Hyderabad, India, focused on turning complex data into predictive models, RAG-powered applications, and autonomous multi-agent workflows.</p>
       <ul>
-        <li>📊 <b>Primary Focus:</b> Data Science, SQL Analytics, BI Dashboards, ML/DL, Generative AI (LLMs &amp; RAG) &amp; Agentic AI Automation</li>
+        <li>📊 <b>Primary Focus:</b> Data Science, SQL Analytics, Power BI Dashboards, ML/DL, Generative AI (LLMs &amp; RAG) &amp; Agentic AI Automation</li>
         <li>🏢 <b>Secondary Focus:</b> Enterprise ERP Backend Development (<b>SAP ABAP Cloud, RAP, CDS Views, OData V4</b>)</li>
-        <li>🚀 <b>Currently Building:</b> End-to-end AI pipelines, multi-agent <b>n8n</b> workflows &amp; scalable enterprise applications</li>
+        <li>🚀 <b>Currently Building:</b> End-to-end AI pipelines, multi-agent <b>n8n</b> workflows &amp; scalable data-driven applications</li>
+        <li>🤝 <b>Open To:</b> Data Science, AI Engineering, ML &amp; SAP ABAP Cloud opportunities and collaborations</li>
       </ul>
     </td>
-    <td width="44%" valign="middle">
+    <td width="45%" valign="middle">
 <pre><code>class RishikMaduri:
     def __init__(self):
         self.role = "Data Scientist &amp; AI Dev"
@@ -71,14 +73,21 @@
 
 ---
 
+### 🧭 Engineering Pipeline
+<p align="center">
+  <code>Raw Data &amp; SQL</code> &rarr; <code>EDA &amp; Statistics</code> &rarr; <code>ML / Deep Learning</code> &rarr; <code>LLMs &amp; RAG</code> &rarr; <code>Agentic AI (n8n)</code> &rarr; <code>Deploy &amp; BI</code>
+</p>
+
+---
+
 ### 🛠️ Tech Arsenal
 
-| Domain | Technologies & Tools |
+| Domain | Technologies &amp; Tools |
 | :--- | :--- |
-| **📊 Data Science & BI** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
-| **🧠 ML & Deep Learning** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-EC6414?style=flat-square&logo=xgboost&logoColor=white) ![NLP](https://img.shields.io/badge/CNN%20%7C%20RNN%20%7C%20NLP-1E293B?style=flat-square) ![Stats](https://img.shields.io/badge/Hypothesis%20%26%20A%2FB%20Testing-0F172A?style=flat-square) |
-| **🤖 GenAI, Agents & Ops** | ![LLMs](https://img.shields.io/badge/LLMs%20%26%20RAG-412991?style=flat-square&logo=openai&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Multi--Agent%20AI-0F172A?style=flat-square) ![n8n](https://img.shields.io/badge/n8n%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![MLOps](https://img.shields.io/badge/MLOps-00A8E8?style=flat-square&logo=mlflow&logoColor=white) |
-| **🏢 Enterprise & Web** | ![SAP](https://img.shields.io/badge/SAP%20ABAP%20Cloud-0FAAFF?style=flat-square&logo=sap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **📊 Data Science &amp; BI** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
+| **🧠 ML &amp; Deep Learning** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-EC6414?style=flat-square&logo=xgboost&logoColor=white) ![NLP](https://img.shields.io/badge/CNN%20%7C%20RNN%20%7C%20NLP-1E293B?style=flat-square) ![Stats](https://img.shields.io/badge/Hypothesis%20%26%20A%2FB%20Testing-0F172A?style=flat-square) |
+| **🤖 GenAI, Agents &amp; Ops** | ![LLMs](https://img.shields.io/badge/LLMs%20%26%20RAG-412991?style=flat-square&logo=openai&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Multi--Agent%20AI-0F172A?style=flat-square) ![n8n](https://img.shields.io/badge/n8n%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![MLOps](https://img.shields.io/badge/MLOps-00A8E8?style=flat-square&logo=mlflow&logoColor=white) |
+| **🏢 Enterprise &amp; Web** | ![SAP](https://img.shields.io/badge/SAP%20ABAP%20Cloud-0FAAFF?style=flat-square&logo=sap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
@@ -88,33 +97,39 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🏦 Loan Default Prediction Engine</h4>
-      <sub><b>XGBoost &bull; Python &bull; SHAP &bull; SQL</b></sub><br/><br/>
-      Trained on <b>150,000 borrower records</b> to predict credit defaults (~7% minority class) achieving <b>0.86 ROC-AUC</b> with SHAP explainability and stratified cross-validation.
+      <sub><b>XGBoost &bull; Python &bull; SHAP &bull; SQL</b></sub>
+      <p>Trained on <b>150,000 borrower records</b> to predict credit defaults (~7% minority class), achieving <b>0.86 ROC-AUC</b> with SHAP explainability and stratified cross-validation.</p>
     </td>
     <td width="50%" valign="top">
       <h4>🛒 UCI Online Retail Analytics Pipeline</h4>
-      <sub><b>SQL (CTEs &amp; Window Functions) &bull; Power BI</b></sub><br/><br/>
-      End-to-end transaction analytics pipeline processing <b>541,909 retail records</b> into interactive Power BI dashboards for revenue and customer insights.
+      <sub><b>SQL (CTEs &amp; Window Functions) &bull; Power BI</b></sub>
+      <p>End-to-end transaction analytics pipeline processing <b>541,909 retail records</b> into interactive Power BI dashboards for revenue and customer insights.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🤖 Crypto Futures RL/ML Trading Bot</h4>
-      <sub><b>Python &bull; PPO &bull; WebSockets &bull; Risk Guards</b></sub><br/><br/>
-      Backtested reinforcement learning trading system with live WebSocket streaming, drawdown circuit breakers &amp; ATR volatility guards across <b>30+ trading pairs</b>.
+      <sub><b>Python &bull; PPO &bull; WebSockets &bull; Risk Guards</b></sub>
+      <p>Backtested reinforcement learning trading system with live WebSocket streaming, drawdown circuit breakers &amp; ATR volatility guards across <b>30+ trading pairs</b>.</p>
     </td>
     <td width="50%" valign="top">
       <h4>🏫 Smart School Management System</h4>
-      <sub><b>SAP S/4HANA &bull; RAP &bull; CDS Views &bull; OData V4</b></sub><br/><br/>
-      Enterprise SAP application running live operations for ECE &amp; EEE departments ahead of campus-wide rollout.
+      <sub><b>SAP S/4HANA &bull; RAP &bull; CDS Views &bull; OData V4</b></sub>
+      <p>Enterprise SAP application running live daily operations for ECE &amp; EEE departments ahead of a planned campus-wide rollout.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📈 GitHub Streak & Activity
+### 📈 GitHub Streak &amp; Activity
 
 <p align="center">
-  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=rishik7575&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=rishik7575&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8)" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishik7575&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+</p>
+
+<br/>
+
+<p align="center">
+  <sub><i>Let's build something intelligent &mdash; reach out at <b>rishikmaduri@gmail.com</b></i></sub>
 </p>
