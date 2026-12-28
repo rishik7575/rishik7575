@@ -23,7 +23,6 @@
 - 📊 **Primary Focus:** Data Science, Predictive Modeling, SQL Analytics & Business Intelligence (**Python, MySQL, PostgreSQL, Power BI, Excel**)
 - 🏢 **Secondary Focus:** Enterprise ERP Backend Development (**SAP ABAP Cloud, RAP, CDS Views, OData V4 & Generative AI**)
 - 🔭 Building end-to-end data pipelines, machine learning models (e.g., *XGBoost loan default prediction*, *UCI Online Retail analytics*), and live enterprise SAP applications
-- 💡 Co-founder at **Learn2Gain Edutech Pvt Ltd**
 - 📫 Reach me at: **rishikmaduri@gmail.com**
 
 ---
