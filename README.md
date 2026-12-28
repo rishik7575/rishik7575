@@ -1,28 +1,24 @@
-<!-- ==================== ANIMATED HEADER BANNER ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Rishik%20Maduri&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20GenAI%20%26%20Agentic%20AI%20%7C%20SAP%20ABAP%20Cloud&descAlignY=60&descSize=18" width="100%" />
-</p>
-
-<!-- ==================== TYPING SVG SUBTITLE ==================== -->
-<p align="center">
-  <a href="https://github.com/rishik7575">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+Data+%26+AI+Systems;Machine+Learning+%7C+Deep+Learning+%7C+LLMs+%26+RAG;Agentic+AI+Workflows+%26+n8n+Automation;SAP+Certified+ABAP+Cloud+%26+GenAI+Developer" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- ==================== SOCIAL & PROFILE METRICS ==================== -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/rishik-venkat-shiva-sai-maduri-960716301/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:rishikmaduri@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://rishik-sap-portfolio.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=rishik7575&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="rishik7575" />
-</p>
+<div align="center">
+  <h1>Hi 👋, I'm Rishik Maduri</h1>
+  <h3>Data Science &bull; GenAI &amp; Agentic AI &bull; SAP ABAP Cloud</h3>
+  <p>
+    <a href="[https://github.com/rishik7575](https://github.com/rishik7575)">
+      <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Intelligent+Data+%26+AI+Systems;Machine+Learning+%7C+Deep+Learning+%7C+LLMs+%26+RAG;Agentic+AI+Workflows+%26+n8n+Automation;SAP+Certified+ABAP+Cloud+%26+GenAI+Developer](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Intelligent+Data+%26+AI+Systems;Machine+Learning+%7C+Deep+Learning+%7C+LLMs+%26+RAG;Agentic+AI+Workflows+%26+n8n+Automation;SAP+Certified+ABAP+Cloud+%26+GenAI+Developer)" alt="Typing SVG" />
+    </a>
+  </p>
+  <p>
+    <a href="[https://www.linkedin.com/in/rishik-venkat-shiva-sai-maduri-960716301/](https://www.linkedin.com/in/rishik-venkat-shiva-sai-maduri-960716301/)" target="_blank">
+      <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" />
+    </a>
+    <a href="mailto:rishikmaduri@gmail.com">
+      <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email" />
+    </a>
+    <a href="[https://rishik-sap-portfolio.netlify.app](https://rishik-sap-portfolio.netlify.app)" target="_blank">
+      <img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)" alt="Portfolio" />
+    </a>
+    <img src="[https://komarev.com/ghpvc/?username=rishik7575&label=Profile%20Views&color=38BDF8&style=for-the-badge](https://komarev.com/ghpvc/?username=rishik7575&label=Profile%20Views&color=38BDF8&style=for-the-badge)" alt="Profile Views" />
+  </p>
+</div>
 
 ---
 
@@ -30,33 +26,29 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
-      <br/>
-      I'm a <b>Data Science & AI Developer</b> based in Hyderabad, India, focused on turning raw data into predictive, generative, and autonomous solutions.
-      <br/><br/>
+    <td width="56%" valign="top">
+      <p>I'm a <b>Data Science &amp; AI Developer</b> based in Hyderabad, India, focused on turning raw data into predictive, generative, and autonomous solutions.</p>
       <ul>
-        <li>📊 <b>Primary Focus:</b> Data Science, SQL Analytics, BI Dashboards, ML/DL, Generative AI (LLMs & RAG) & Agentic AI Automation</li>
+        <li>📊 <b>Primary Focus:</b> Data Science, SQL Analytics, BI Dashboards, ML/DL, Generative AI (LLMs &amp; RAG) &amp; Agentic AI Automation</li>
         <li>🏢 <b>Secondary Focus:</b> Enterprise ERP Backend Development (<b>SAP ABAP Cloud, RAP, CDS Views, OData V4</b>)</li>
-        <li>🚀 <b>Currently Building:</b> End-to-end AI pipelines, multi-agent <b>n8n</b> workflows & scalable enterprise applications</li>
+        <li>🚀 <b>Currently Building:</b> End-to-end AI pipelines, multi-agent <b>n8n</b> workflows &amp; scalable enterprise applications</li>
       </ul>
     </td>
-    <td width="42%" valign="center">
-      ```python
-      class RishikMaduri:
-          def __init__(self):
-              self.role = "Data Scientist & AI Dev"
-              self.secondary = "SAP ABAP Cloud Dev"
-              self.location = "Hyderabad, IN"
-              self.focus = [
-                  "ML / Deep Learning",
-                  "GenAI & RAG",
-                  "Agentic AI (n8n)",
-                  "SAP S/4HANA RAP"
-              ]
+    <td width="44%" valign="middle">
+<pre><code>class RishikMaduri:
+    def __init__(self):
+        self.role = "Data Scientist &amp; AI Dev"
+        self.secondary = "SAP ABAP Cloud Dev"
+        self.location = "Hyderabad, IN"
+        self.focus = [
+            "ML / Deep Learning",
+            "GenAI &amp; RAG",
+            "Agentic AI (n8n)",
+            "SAP S/4HANA RAP"
+        ]
 
-          def motto(self):
-              return "Build. Automate. Scale."
-      ```
+    def motto(self):
+        return "Build. Automate. Scale."</code></pre>
     </td>
   </tr>
 </table>
@@ -96,47 +88,33 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🏦 Loan Default Prediction Engine</h4>
-      <sub><b>XGBoost • Python • SHAP • SQL</b></sub><br/><br/>
+      <sub><b>XGBoost &bull; Python &bull; SHAP &bull; SQL</b></sub><br/><br/>
       Trained on <b>150,000 borrower records</b> to predict credit defaults (~7% minority class) achieving <b>0.86 ROC-AUC</b> with SHAP explainability and stratified cross-validation.
     </td>
     <td width="50%" valign="top">
       <h4>🛒 UCI Online Retail Analytics Pipeline</h4>
-      <sub><b>SQL (CTEs & Window Functions) • Power BI</b></sub><br/><br/>
+      <sub><b>SQL (CTEs &amp; Window Functions) &bull; Power BI</b></sub><br/><br/>
       End-to-end transaction analytics pipeline processing <b>541,909 retail records</b> into interactive Power BI dashboards for revenue and customer insights.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🤖 Crypto Futures RL/ML Trading Bot</h4>
-      <sub><b>Python • PPO • WebSockets • Risk Guards</b></sub><br/><br/>
-      Backtested reinforcement learning trading system with live WebSocket streaming, drawdown circuit breakers & ATR volatility guards across <b>30+ trading pairs</b>.
+      <sub><b>Python &bull; PPO &bull; WebSockets &bull; Risk Guards</b></sub><br/><br/>
+      Backtested reinforcement learning trading system with live WebSocket streaming, drawdown circuit breakers &amp; ATR volatility guards across <b>30+ trading pairs</b>.
     </td>
     <td width="50%" valign="top">
       <h4>🏫 Smart School Management System</h4>
-      <sub><b>SAP S/4HANA • RAP • CDS Views • OData V4</b></sub><br/><br/>
-      Enterprise SAP application running live operations for ECE & EEE departments ahead of campus-wide rollout.
+      <sub><b>SAP S/4HANA &bull; RAP &bull; CDS Views &bull; OData V4</b></sub><br/><br/>
+      Enterprise SAP application running live operations for ECE &amp; EEE departments ahead of campus-wide rollout.
     </td>
   </tr>
 </table>
 
 ---
 
-### 📈 GitHub Analytics
+### 📈 GitHub Streak & Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rishik7575&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rishik7575&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishik7575&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishik7575&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
-
-<!-- ==================== FOOTER WAVE ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=rishik7575&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=rishik7575&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8)" alt="GitHub Streak Stats" />
 </p>
