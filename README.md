@@ -28,10 +28,17 @@
 
 ---
 
-### 🏆 Certifications
+### 🏆 Certifications *(click any badge to verify on Credly)*
 <p align="left">
-  <img src="https://img.shields.io/badge/SAP%20Certified%20Associate-ABAP%20Cloud%20Backend%20Developer-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ABAP Cloud Certified" />
-  <img src="https://img.shields.io/badge/SAP%20Certified-Generative%20AI%20Developer-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP GenAI Certified" />
+  <a href="https://www.credly.com/earner/earned/badge/151569b5-0148-4102-9e6e-c4fa0bde7bb7" target="_blank">
+    <img src="https://img.shields.io/badge/SAP%20Certified%20Associate-ABAP%20Cloud%20Backend%20Developer-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ABAP Cloud Certified" />
+  </a>
+  <a href="https://www.credly.com/earner/earned/badge/412d2d3a-1754-421c-8b34-bad8412ca63b" target="_blank">
+    <img src="https://img.shields.io/badge/SAP%20Certified-Generative%20AI%20Developer-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP GenAI Certified" />
+  </a>
+  <a href="https://www.credly.com/earner/earned/badge/0c59177f-22d4-4b6c-9c5c-3fca15b66482" target="_blank">
+    <img src="https://img.shields.io/badge/SAP%20Certified-Joule%20AI%20Copilot-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Joule Certified" />
+  </a>
 </p>
 
 ---
