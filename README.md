@@ -23,7 +23,6 @@
 - 📊 **Primary Focus:** Data Science, Machine Learning, Deep Learning, Generative AI (LLMs & RAG) & Agentic AI Automation
 - 🏢 **Secondary Focus:** Enterprise ERP Backend Development (**SAP ABAP Cloud, RAP, CDS Views, OData V4 & Generative AI**)
 - 🔭 Building end-to-end data pipelines, predictive ML/DL models, multi-agent AI workflows (**n8n**), and live enterprise SAP applications
-- 💡 Co-founder at **Learn2Gain Edutech Pvt Ltd**
 - 📫 Reach me at: **rishikmaduri@gmail.com**
 
 ---
